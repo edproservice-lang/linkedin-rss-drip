@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dispatch Cove — LinkedIn drip</title>
+    <link>https://dispatchcove.com/</link>
+    <description>Slow drip of older Dispatch Cove articles for LinkedIn. Not the site&apos;s live feed.</description>
+    <lastBuildDate>Fri, 04 Dec 2026 15:53:06 -0300</lastBuildDate>
+    <atom:link rel="self" type="application/rss+xml" href="https://edproservice-lang.github.io/linkedin-rss-drip/dispatch-drip.xml"/>
+    <item>
+      <title>Hours of Service for Dispatchers</title>
+      <link>https://dispatchcove.com/compliance/hours-of-service-for-dispatchers/</link>
+      <guid isPermaLink="true">https://dispatchcove.com/compliance/hours-of-service-for-dispatchers/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:53:06 -0300</pubDate>
+    </item>
+  </channel>
+</rss>
