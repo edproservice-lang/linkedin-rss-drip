@@ -82,6 +82,14 @@
           "silo": "outdoor",
           "slug": "how-to-winterize-a-garden-hose-and-nozzle",
           "released_at": "2026-12-09T01:03:44.332364-03:00"
+        },
+        {
+          "title": "How to Store Garden Tools So They Don't Rust",
+          "link": "https://dailyinsightdesk.com/tools/how-to-store-garden-tools-so-they-dont-rust/",
+          "published": "2026-11-20",
+          "silo": "tools",
+          "slug": "how-to-store-garden-tools-so-they-dont-rust",
+          "released_at": "2026-12-10T00:57:00.176503-03:00"
         }
       ]
     },
@@ -166,6 +174,14 @@
           "silo": "getting-started",
           "slug": "how-to-find-owner-operators-to-dispatch",
           "released_at": "2026-12-09T01:03:44.332364-03:00"
+        },
+        {
+          "title": "How to Read a Rate Confirmation: Practical Dispatch Guide",
+          "link": "https://dispatchcove.com/getting-started/how-to-read-a-rate-confirmation/",
+          "published": "2026-11-29",
+          "silo": "getting-started",
+          "slug": "how-to-read-a-rate-confirmation",
+          "released_at": "2026-12-10T00:57:00.176503-03:00"
         }
       ]
     }
