@@ -4,8 +4,14 @@
     <title>Daily Insight Desk — LinkedIn drip</title>
     <link>https://dailyinsightdesk.com/</link>
     <description>Slow drip of older Daily Insight Desk articles for LinkedIn. Not the site&apos;s live feed.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:58:53 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:40:39 -0300</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml" href="https://edproservice-lang.github.io/linkedin-rss-drip/daily-drip.xml"/>
+    <item>
+      <title>How to Keep Mice Out of the Attic: 5 Steps</title>
+      <link>https://dailyinsightdesk.com/outdoor/how-to-keep-mice-out-of-attic/</link>
+      <guid isPermaLink="true">https://dailyinsightdesk.com/outdoor/how-to-keep-mice-out-of-attic/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:40:39 -0300</pubDate>
+    </item>
     <item>
       <title>How Long Do Mouse Repellent Pouches Last? Lifespan Guide</title>
       <link>https://dailyinsightdesk.com/outdoor/how-long-do-mouse-repellent-pouches-last/</link>
@@ -119,12 +125,6 @@
       <link>https://dailyinsightdesk.com/tools/how-to-store-garden-tools-so-they-dont-rust/</link>
       <guid isPermaLink="true">https://dailyinsightdesk.com/tools/how-to-store-garden-tools-so-they-dont-rust/</guid>
       <pubDate>Thu, 10 Dec 2026 00:57:00 -0300</pubDate>
-    </item>
-    <item>
-      <title>How to Winterize a Garden Hose and Nozzle</title>
-      <link>https://dailyinsightdesk.com/outdoor/how-to-winterize-a-garden-hose-and-nozzle/</link>
-      <guid isPermaLink="true">https://dailyinsightdesk.com/outdoor/how-to-winterize-a-garden-hose-and-nozzle/</guid>
-      <pubDate>Wed, 09 Dec 2026 01:03:44 -0300</pubDate>
     </item>
   </channel>
 </rss>
